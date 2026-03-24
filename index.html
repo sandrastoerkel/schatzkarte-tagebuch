@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schatzkarte Übungstagebuch</title>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold: #D4A017;
+    --gold-light: #F5D060;
+    --gold-glow: #FFF3C4;
+    --parchment: #FFFDF7;
+    --ink: #3B2F1E;
+    --ink-soft: #7A6B55;
+    --accent-blue: #2D7D9A;
+    --accent-green: #4A7C59;
+    --shadow: rgba(59,47,30,0.1);
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Nunito', sans-serif;
+    color: var(--ink);
+    background: var(--parchment);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    background-image:
+      radial-gradient(ellipse at 15% 85%, rgba(212,160,23,0.06) 0%, transparent 50%),
+      radial-gradient(ellipse at 85% 15%, rgba(45,125,154,0.04) 0%, transparent 50%);
+  }
+
+  .container {
+    max-width: 460px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: linear-gradient(135deg, var(--gold), var(--gold-light));
+    color: white;
+    padding: 0.3rem 1rem;
+    border-radius: 30px;
+    font-size: 0.72rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 1rem;
+    box-shadow: 0 3px 10px rgba(212,160,23,0.3);
+  }
+
+  h1 {
+    font-family: 'Caveat', cursive;
+    font-size: 2.5rem;
+    line-height: 1.2;
+    margin-bottom: 0.5rem;
+  }
+
+  .subtitle {
+    color: var(--ink-soft);
+    font-size: 0.95rem;
+    margin-bottom: 2rem;
+  }
+
+  .cards {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: white;
+    border-radius: 16px;
+    padding: 1.3rem 1.5rem;
+    box-shadow: 0 3px 15px var(--shadow);
+    text-decoration: none;
+    color: var(--ink);
+    border: 2px solid transparent;
+    transition: all 0.2s;
+  }
+
+  .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px var(--shadow);
+    border-color: var(--gold-glow);
+  }
+
+  .card-icon {
+    font-size: 2.2rem;
+    flex-shrink: 0;
+  }
+
+  .card-text {
+    text-align: left;
+  }
+
+  .card-title {
+    font-family: 'Caveat', cursive;
+    font-size: 1.5rem;
+    line-height: 1.2;
+  }
+
+  .card:first-child .card-title { color: var(--accent-blue); }
+  .card:last-child .card-title { color: var(--accent-green); }
+
+  .card-desc {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+    font-weight: 600;
+  }
+
+  footer {
+    margin-top: 2.5rem;
+    font-size: 0.7rem;
+    color: var(--ink-soft);
+    opacity: 0.5;
+  }
+</style>
+</head>
+<body>
+
+<div class="container">
+  <div class="badge">⭐ Schatzkarte Lerncoaching</div>
+  <h1>📓 Übungstagebuch</h1>
+  <p class="subtitle">Wähle dein Tagebuch:</p>
+
+  <div class="cards">
+    <a class="card" href="uebungstagebuch_kind1.html">
+      <div class="card-icon">📘</div>
+      <div class="card-text">
+        <div class="card-title">Tagebuch Kind 1</div>
+        <div class="card-desc">Übungen mit App-Minuten tracken</div>
+      </div>
+    </a>
+    <a class="card" href="uebungstagebuch_kind2.html">
+      <div class="card-icon">📗</div>
+      <div class="card-text">
+        <div class="card-title">Tagebuch Kind 2</div>
+        <div class="card-desc">Übungen mit App- und Lese-Minuten tracken</div>
+      </div>
+    </a>
+  </div>
+
+  <footer>Schatzkarte Lerncoaching · Übungstagebuch</footer>
+</div>
+
+</body>
+</html>
